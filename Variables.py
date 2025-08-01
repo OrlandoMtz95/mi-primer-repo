@@ -1,8 +1,7 @@
 
-texto = "Master en python"
-texto2= "Con victor robles"
+texto = "Variables"
+
 numero = 45
  
 print (texto)
-print (texto2)
 print (numero)
